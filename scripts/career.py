@@ -1,6 +1,10 @@
 # Renders career.svg and career-narrow.svg (phones): animated timeline, newest first. Edit JOBS, then rerun.
 # CSS inside the SVG: entries slide in once, then a spark climbs the line and the current job pulses.
+import os
+from pathlib import Path
 from textwrap import wrap
+
+os.chdir(Path(__file__).resolve().parents[1])  # outputs live at the repository root
 JOBS = [  # dates, company, what, colour
     ("Mar 2024 – now", "QuantStack", "Apache Arrow in C++20 (Sparrow), WebAssembly packaging", "#58a6ff"),
     ("Jun – Dec 2023", "Cintoo", "Senior C++ engineer: laser scans, 3D visualisation", "#a371f7"),

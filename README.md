@@ -1,10 +1,11 @@
 # Alexis Placet, C++ Open-Source Software Engineer 👋
 
-<p align="center"><img src="sparrow.webp" width="560" alt="A flying sparrow drawn as a rotating 3D point cloud"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="sparrow-light.webp"><img src="sparrow.webp" width="560" alt="A flying sparrow drawn as a rotating 3D point cloud"></picture></p>
 
-C++ Scientific Software Engineer at [QuantStack](https://quantstack.net), based in Rennes, France.
-12+ years of experience in **C++ software architecture, performance optimization, parallel programming and high-performance computing (HPC)**.
-I work on open-source data engineering and scientific computing: **Apache Arrow** in **C++20**, and **WebAssembly** packages for **JupyterLite**.
+I build open-source data and scientific tools at [QuantStack](https://quantstack.net) in Rennes, France: Apache Arrow in C++20, and WebAssembly packages for JupyterLite.
+12+ years of C++, in software architecture, performance optimization and high-performance computing.
+
+**▶ [Try Sparrow in your browser](https://sparrow-org.github.io/sparrow/jupyterlite)**, no installation needed.
 
 ## Open-source projects: Apache Arrow, WebAssembly, Jupyter
 
@@ -16,13 +17,18 @@ I work on open-source data engineering and scientific computing: **Apache Arrow*
 
 <picture><source media="(max-width: 600px)" srcset="github-narrow.svg"><img src="github.svg" alt="Alexis Placet's GitHub statistics: commits, pull requests, code reviews and top open-source projects"></picture>
 
+<details>
+<summary>3D view of my contributions over the last year</summary>
+
 <picture><source media="(max-width: 600px)" srcset="contributions-narrow.svg"><img src="contributions.svg" alt="3D chart of Alexis Placet's GitHub contributions over the last year"></picture>
+
+</details>
 
 ## Recently merged pull requests
 
 <!-- recent-prs -->
+- [Add ruff wasm CLI recipe](https://github.com/emscripten-forge/recipes/pull/9243) in `emscripten-forge/recipes`, 29 Dec 2026
 - [ffmpeg: enable libx264, libvpx, libwebp, libopus and libvorbis](https://github.com/emscripten-forge/recipes/pull/9126) in `emscripten-forge/recipes`, 29 Dec 2026
-- [Add docling-parse](https://github.com/emscripten-forge/recipes/pull/9206) in `emscripten-forge/recipes`, 28 Dec 2026
 - [Expose typed has\_value(i) and value(i) accessors](https://github.com/sparrow-org/sparrow/pull/28) in `sparrow-org/sparrow`, 23 Dec 2026
 - [Fix view array offset handling and long values across insert and erase](https://github.com/sparrow-org/sparrow/pull/31) in `sparrow-org/sparrow`, 23 Dec 2026
 - [Don't panic when a logger is already installed](https://github.com/GachiLord/pyegui/pull/3) in `GachiLord/pyegui`, 17 Dec 2026
@@ -58,7 +64,7 @@ I work on open-source data engineering and scientific computing: **Apache Arrow*
 
 Engineering degree from ESEO Angers. I speak French and English.
 
-**Skills:** C++ (C++11 to C++20) · Python · CMake · OpenCL · multithreading · WebAssembly · Apache Arrow · software architecture
+**Also:** Python · CMake · OpenCL · multithreading
 
 ## Contact
 

@@ -1,11 +1,13 @@
 # Renders contributions.svg (3D chart of the last year) and github.svg (numbers), each with a
 # -narrow variant for phones, and the recent pull requests list in README.md.
+# Run by .github/workflows/contributions.yml: python3 scripts/update_profile.py
 # Static SVG (nothing to animate or decode). Needs an authenticated `gh`.
-import json, re, subprocess
+import json, os, re, subprocess
 from collections import Counter
 from datetime import date
 from pathlib import Path
 
+os.chdir(Path(__file__).resolve().parents[1])  # outputs live at the repository root
 USER = "Alex-PLACET"
 QUERY = """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
   totalContributions weeks{contributionDays{date contributionCount weekday}}}}}}"""
