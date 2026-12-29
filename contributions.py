@@ -1,8 +1,9 @@
 # Renders contributions.svg (3D chart of the last year) and github.svg (numbers).
 # Static SVG (nothing to animate or decode). Needs an authenticated `gh`.
-import json, subprocess
+import json, re, subprocess
 from collections import Counter
 from datetime import date
+from pathlib import Path
 
 USER = "Alex-PLACET"
 QUERY = """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
@@ -98,3 +99,18 @@ for i, (repo, n) in enumerate(top):
                f'<rect x="250" y="{y}" width="{420 * n / top[0][1]:.0f}" height="20" rx="4" fill="{TOPS[2 + i % 3]}"/>'
                f'<text x="{258 + 420 * n / top[0][1]:.0f}" y="{y + 15}" font-size="14">{n}</text>')
 open("github.svg", "w").write("".join(out) + "</svg>")
+
+
+# README.md: recently merged pull requests, rewritten between the two markers
+recent = sorted((i for p in pages for i in p["items"]), key=lambda i: i["pull_request"]["merged_at"], reverse=True)[:5]
+lines = []
+for pr in recent:
+    title = re.sub(r"([\\`*_\[\]<>])", r"\\\1", pr["title"])
+    repo = pr["repository_url"].split("/repos/")[1]
+    day = date.fromisoformat(pr["pull_request"]["merged_at"][:10]).strftime("%d %b %Y")
+    lines.append(f"- [{title}]({pr['html_url']}) in `{repo}`, {day}")
+readme = Path("README.md").read_text(encoding="utf-8")
+block = "<!-- recent-prs -->\n" + "\n".join(lines) + "\n<!-- /recent-prs -->"
+readme, found = re.subn(r"<!-- recent-prs -->.*?<!-- /recent-prs -->", lambda _: block, readme, flags=re.S)
+assert found == 1, "recent-prs markers missing from README.md"
+Path("README.md").write_text(readme, encoding="utf-8")

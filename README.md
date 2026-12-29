@@ -18,6 +18,16 @@ I work on open-source data engineering and scientific computing: **Apache Arrow*
 
 ![3D chart of Alexis Placet's GitHub contributions over the last year](contributions.svg)
 
+## Recently merged pull requests
+
+<!-- recent-prs -->
+- [ffmpeg: enable libx264, libvpx, libwebp, libopus and libvorbis](https://github.com/emscripten-forge/recipes/pull/9126) in `emscripten-forge/recipes`, 29 Dec 2026
+- [Add docling-parse](https://github.com/emscripten-forge/recipes/pull/9206) in `emscripten-forge/recipes`, 28 Dec 2026
+- [Add x264](https://github.com/emscripten-forge/recipes/pull/9122) in `emscripten-forge/recipes`, 28 Dec 2026
+- [Add mapbox-earcut](https://github.com/emscripten-forge/recipes/pull/9127) in `emscripten-forge/recipes`, 28 Dec 2026
+- [Add libvpx](https://github.com/emscripten-forge/recipes/pull/9123) in `emscripten-forge/recipes`, 28 Dec 2026
+<!-- /recent-prs -->
+
 ## Side projects
 
 - [canvas-host-egui](https://github.com/Alex-PLACET/canvas-host-egui): run egui in JupyterLite notebooks
