@@ -17,13 +17,6 @@ I build open-source data and scientific tools at [QuantStack](https://quantstack
 
 <picture><source media="(max-width: 600px)" srcset="github-narrow.svg"><img src="github.svg" alt="Alexis Placet's GitHub statistics: commits, pull requests, code reviews and top open-source projects"></picture>
 
-<details>
-<summary>3D view of my contributions over the last year</summary>
-
-<picture><source media="(max-width: 600px)" srcset="contributions-narrow.svg"><img src="contributions.svg" alt="3D chart of Alexis Placet's GitHub contributions over the last year"></picture>
-
-</details>
-
 ## Recently merged pull requests
 
 <!-- recent-prs -->
@@ -50,8 +43,7 @@ I build open-source data and scientific tools at [QuantStack](https://quantstack
 
 <picture><source media="(max-width: 600px)" srcset="career-narrow.svg"><img src="career.svg" alt="Career timeline of Alexis Placet: QuantStack, Cintoo, Quandela, DxO, Mensia Technologies, Texas Instruments"></picture>
 
-<details>
-<summary>Experience by domain</summary>
+### Experience by domain
 
 - **Data and scientific computing:** Apache Arrow at QuantStack
 - **3D and point clouds:** laser scan visualisation and mesh processing at Cintoo
@@ -59,8 +51,6 @@ I build open-source data and scientific tools at [QuantStack](https://quantstack
 - **Image processing:** Nik Collection engine at DxO
 - **Real-time signal processing:** EEG software for medical devices at Mensia Technologies
 - **GPU computing:** OpenCL on embedded platforms at Texas Instruments
-
-</details>
 
 Engineering degree from ESEO Angers. I speak French and English.
 
