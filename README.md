@@ -14,18 +14,18 @@ I work on open-source data engineering and scientific computing: **Apache Arrow*
 
 ## GitHub activity and contributions
 
-![Alexis Placet's GitHub statistics: commits, pull requests, code reviews and top open-source projects](github.svg)
+<picture><source media="(max-width: 600px)" srcset="github-narrow.svg"><img src="github.svg" alt="Alexis Placet's GitHub statistics: commits, pull requests, code reviews and top open-source projects"></picture>
 
-![3D chart of Alexis Placet's GitHub contributions over the last year](contributions.svg)
+<picture><source media="(max-width: 600px)" srcset="contributions-narrow.svg"><img src="contributions.svg" alt="3D chart of Alexis Placet's GitHub contributions over the last year"></picture>
 
 ## Recently merged pull requests
 
 <!-- recent-prs -->
 - [ffmpeg: enable libx264, libvpx, libwebp, libopus and libvorbis](https://github.com/emscripten-forge/recipes/pull/9126) in `emscripten-forge/recipes`, 29 Dec 2026
 - [Add docling-parse](https://github.com/emscripten-forge/recipes/pull/9206) in `emscripten-forge/recipes`, 28 Dec 2026
-- [Add x264](https://github.com/emscripten-forge/recipes/pull/9122) in `emscripten-forge/recipes`, 28 Dec 2026
-- [Add mapbox-earcut](https://github.com/emscripten-forge/recipes/pull/9127) in `emscripten-forge/recipes`, 28 Dec 2026
-- [Add libvpx](https://github.com/emscripten-forge/recipes/pull/9123) in `emscripten-forge/recipes`, 28 Dec 2026
+- [Expose typed has\_value(i) and value(i) accessors](https://github.com/sparrow-org/sparrow/pull/28) in `sparrow-org/sparrow`, 23 Dec 2026
+- [Fix view array offset handling and long values across insert and erase](https://github.com/sparrow-org/sparrow/pull/31) in `sparrow-org/sparrow`, 23 Dec 2026
+- [Don't panic when a logger is already installed](https://github.com/GachiLord/pyegui/pull/3) in `GachiLord/pyegui`, 17 Dec 2026
 <!-- /recent-prs -->
 
 ## Side projects
@@ -42,7 +42,10 @@ I work on open-source data engineering and scientific computing: **Apache Arrow*
 
 ## C++ engineering experience
 
-![Career timeline of Alexis Placet: QuantStack, Cintoo, Quandela, DxO, Mensia Technologies, Texas Instruments](career.svg)
+<picture><source media="(max-width: 600px)" srcset="career-narrow.svg"><img src="career.svg" alt="Career timeline of Alexis Placet: QuantStack, Cintoo, Quandela, DxO, Mensia Technologies, Texas Instruments"></picture>
+
+<details>
+<summary>Experience by domain</summary>
 
 - **Data and scientific computing:** Apache Arrow at QuantStack
 - **3D and point clouds:** laser scan visualisation and mesh processing at Cintoo
@@ -50,6 +53,8 @@ I work on open-source data engineering and scientific computing: **Apache Arrow*
 - **Image processing:** Nik Collection engine at DxO
 - **Real-time signal processing:** EEG software for medical devices at Mensia Technologies
 - **GPU computing:** OpenCL on embedded platforms at Texas Instruments
+
+</details>
 
 Engineering degree from ESEO Angers. I speak French and English.
 
